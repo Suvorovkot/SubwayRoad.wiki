@@ -1,2 +1,2 @@
 First model of project structure.
-![](https://pp.userapi.com/c845121/v845121054/1ca61f/DxCc5aZJsJ4.jpg)
+![](https://vk.com/doc77128914_494090962?hash=83f751d658f3f00ddc&dl=f90b42cdc9e6bd0216)
