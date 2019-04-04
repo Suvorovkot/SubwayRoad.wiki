@@ -1,0 +1,1 @@
+https://pp.userapi.com/c844216/v844216655/1d85bd/UuObouq5r0w.jpg
