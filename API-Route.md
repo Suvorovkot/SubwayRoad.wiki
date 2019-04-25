@@ -5,4 +5,6 @@
 ### `GET /metro/$city/spans/&id` : List[Span]
 * `$city` - name of city (String)
 * `$id` - fromid or toid of station
+### `GET /metro/$city/spans` : List[Span]
+* `$city` - name of city (String)
 
