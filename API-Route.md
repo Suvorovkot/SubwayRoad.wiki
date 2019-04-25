@@ -18,4 +18,19 @@
 ### `DELETE /metro/$city/spans` : String
 * `$city` - name of city
 * `entity` - Span object
+## Stations
+### `GET /metro/$city/stations/&id` : Station
+* `$city` - name of city (String)
+* `$id` - `id`of station
+### `GET /metro/$city/stations` : List[Stations]
+* `$city` - name of city (String)
+### `PATCH /metro/$city/stations` : String
+* `$city` - name of city
+* `entity` - Station object
+### `POST /metro/$city/stations` : String
+* `$city` - name of city
+* `entity` - Station object
+### `DELETE /metro/$city/stations` : String
+* `$city` - name of city
+* `entity` - Station object
 
