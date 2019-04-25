@@ -4,7 +4,13 @@
 * `$to` - to Station name (String)
 ### `GET /metro/$city/spans/&id` : List[Span]
 * `$city` - name of city (String)
-* `$id` - fromid or toid of station
+* `$id` - `fromid` or `toid` of station
 ### `GET /metro/$city/spans` : List[Span]
 * `$city` - name of city (String)
+### `PATCH /metro/$city/spans` : String
+* `$city` - name of city
+* `entity` - Span object
+### `POST /metro/$city/spans` : String
+* `$city` - name of city
+* `entity` - Span object
 
