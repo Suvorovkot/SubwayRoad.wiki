@@ -1,4 +1,4 @@
-### Все репозитории при инициализации получают город, с которым работают: `_val someRepository = new Repository("cityName")_`
+### Все репозитории при инициализации получают город, с которым работают: `val someRepository = new Repository("cityName")`
 ***
 ## Station
 * `getAll: Future[List[Station]]` - Возвращает список всех станций в городе.
