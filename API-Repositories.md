@@ -22,3 +22,12 @@
 * `create(params: Span): Future[String]` - Создает в базе данных новую строку с указанными данными перегона. В случае - успеха возвращает сообщение о том, что новая строка добавлена в таблицу.
 * `update(params: Span): Future[String]` - Обновляет в базе данных в таблице перегонов строку по указанным данным перегона. В случае - успеха возвращает сообщение о том, что строка обновлена.
 * `delete(params: Span): Future[String]` - Удаляет из таблицы перегонов строку о указанным данным перегона. В случае - успеха возвращает сообщение о том, что строка удалена.
+***
+## Line
+* `getAll: Future[List[Line]]`
+* `getById(lnId: Int): Future[Line]`
+* `getByName(lnName: String): Future[Line]`
+* `getByColor(lnColor: String): Future[Line]`
+* `create(params: Line): Future[String]` - Создает в базе данных новую строку с указанными данными линии. В случае - успеха возвращает сообщение о том, что новая строка добавлена в таблицу.
+* `update(lnId: Int, params: Line): Future[String]`
+* `delete(lnId: Int): Future[String]`
