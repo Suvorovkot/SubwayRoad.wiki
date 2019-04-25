@@ -13,4 +13,7 @@
 ### `POST /metro/$city/spans` : String
 * `$city` - name of city
 * `entity` - Span object
+### `DELETE /metro/$city/spans` : String
+* `$city` - name of city
+* `entity` - Span object
 
